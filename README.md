@@ -1,14 +1,16 @@
 <h1 align="center">Hi 👋, I'm Matin Nouranian</h1>
-<h3 align="center">🎮 Gamer | 💻 CS Student | 🐧 Linux User | 🛠️ Aspiring Full-Stack Developer</h3>
+<h3 align="center">🎮 Gamer | 💻 CS Student | 🐧 Linux User | 🐍 Aspiring Python Backend Developer</h3>
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🎓 I’m Matin Nouranian, a Computer Engineering (Software) student  
-- 🐍 I know basic **Python** and I'm currently learning **Backend Development** with **Django** and **FastAPI**  
-- 🌐 I’m also learning **Frontend Development** (HTML, CSS, JavaScript)  
-- 🧠 Passionate about **Artificial Intelligence** and **Game Development**  
+- 🐍 Currently learning **Backend Development** with **Python**, focusing on **Django** and **FastAPI** 
+- 🌐 I’m also learning **Frontend Development** (HTML, CSS, JavaScript)
+- 🔐 Interested in **Web Application Security** and **Bug Bounty**
+- 🖥️ Exploring **Desktop Application Development** with Python  
+- 🧠 Passionate about technology, cybersecurity, and building useful software 
 - 🐧 Comfortable using **Ubuntu Linux**, previously worked with **Windows**  
 - 🎮 Gaming, technology, and solving real-world problems inspire me  
 
@@ -20,7 +22,8 @@
 - Build responsive **Frontend UIs** with HTML, CSS, JS  
 - Learn **Git** and use **GitHub** for version control and collaboration  
 - Improve my **Linux skills** for development and deployment  
-- Explore **AI** concepts and game development projects  
+- Learn **Web Application Security** and practice **Bug Bounty**
+- Build cross-platform **Desktop Applications** with Python  
 
 ---
 
@@ -33,16 +36,22 @@
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Tools & OS:  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  ![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)  ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)  ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)  ![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)  ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)  ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mat-84&show_icons=true&theme=radical" alt="Mat-84's GitHub Stats" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=Mat-84&theme=radical&hide_border=false" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mat-84&show_icons=true&theme=radical" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mat-84&theme=radical" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mat-84&layout=compact&theme=radical" alt="Top Languages"/>
 </p>
 
 ---
